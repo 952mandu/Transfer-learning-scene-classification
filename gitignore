@@ -1,0 +1,15 @@
+# Data (not included)
+seg_train/
+seg_test/
+data/
+*.zip
+
+# Training results and model files
+results_*/
+*.h5
+*.keras
+
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+__MACOSX/
